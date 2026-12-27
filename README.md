@@ -1,6 +1,6 @@
 # One green equation and the Ramsey numbers for x + y = z, x + y = z, x_1 + ... + x_k = y
 
-Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
+Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026. The proof was found with AI assistance (Claude and GPT) and checked in Lean. No human referee has checked the result.
 
 **Source.** [arXiv:2612.27463](https://arxiv.org/abs/2612.27463), on whether restricting the third colour to the single equation x + y + (k − 2)z = t preserves the threshold S(3;2,2,k) and its extremal colourings.
 
