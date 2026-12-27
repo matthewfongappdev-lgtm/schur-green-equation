@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them as below."
+title: "One green equation and the Ramsey numbers for x + y = z, x + y = z, x_1 + ... + x_k = y"
+authors:
+  - family-names: Fong
+    given-names: Matthew
+    affiliation: "Tonbridge School, Tonbridge, UK"
+date-released: 2026-12-20
+version: "1.0.0"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
